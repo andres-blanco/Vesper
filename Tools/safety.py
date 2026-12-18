@@ -91,7 +91,7 @@ def prepare(contents):
     for source in Path("Sources").glob("*.swift"):
         read(source)
     (contents / "Info.plist").write_bytes(read(Path("Info.plist")))
-    for name in ("LICENSE", "THIRD-PARTY.md"):
+    for name in ("LICENSE", "README.md"):
         (resources / name).write_bytes(read(Path(name)))
     for name in ("Vesper.icns", "architecture.json", "places.json", "affinity.json", "feature.json", "index.json",
                  "locations.json", "mexico.json", "more.json", "movements.json", "museums.json", "traits.json"):

@@ -4,7 +4,7 @@ cd "$(dirname "$0")/.."
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 mkdir "$tmp/Tools"
-cp -R .gitignore .githooks LICENSE THIRD-PARTY.md package.sh "$tmp/"
+cp -R .gitignore .githooks LICENSE README.md package.sh "$tmp/"
 cp Tools/safety.py "$tmp/Tools/"
 cd "$tmp"
 git init -q -b main
@@ -77,7 +77,7 @@ test ! -e Contents/Resources/unlisted.jpg
 mkdir Online
 VESPER_ONLINE_ONLY=1 /usr/bin/python3 Tools/safety.py prepare Online
 test -f Online/Resources/feature.json
-for notice in LICENSE THIRD-PARTY.md; do
+for notice in LICENSE README.md; do
   cmp "$notice" "Contents/Resources/$notice"
   cmp "$notice" "Online/Resources/$notice"
   unzip -p build/Vesper-source.zip "Vesper/$notice" | cmp "$notice" -
