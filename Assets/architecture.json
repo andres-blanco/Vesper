@@ -1,0 +1,922 @@
+{
+  "buildings": [
+    {
+      "id": "building-sch",
+      "title": "Rietveld Schröder House",
+      "architect": "Gerrit Rietveld & Truus Schröder",
+      "date": "1924",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "style": "De Stijl",
+      "use": "House",
+      "observation": "Follow one horizontal edge until it meets a vertical. Upstairs, sliding partitions let the family change which spaces were separate.",
+      "views": [
+        {
+          "page": 49902034,
+          "bundled": true,
+          "label": "Exterior",
+          "credit": "Sailko",
+          "license": "CC BY 3.0",
+          "terms": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_01.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Casa_Rietveld_Schr%C3%B6der_01.jpg/960px-Casa_Rietveld_Schr%C3%B6der_01.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Casa_Rietveld_Schr%C3%B6der_01.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 49902043,
+          "label": "Open corner",
+          "credit": "Sailko",
+          "license": "CC BY 3.0",
+          "terms": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_10_angolo_a_scomparsa.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Casa_Rietveld_Schr%C3%B6der_10_angolo_a_scomparsa.jpg/960px-Casa_Rietveld_Schr%C3%B6der_10_angolo_a_scomparsa.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Casa_Rietveld_Schr%C3%B6der_10_angolo_a_scomparsa.jpg",
+          "ratio": 1.43056
+        },
+        {
+          "page": 131678602,
+          "bundled": true,
+          "label": "Upper floor",
+          "credit": "Olivermal",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg/960px-Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 131678571,
+          "label": "Interior",
+          "credit": "Olivermal",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rietveld_Schroeder_Huis_Utrecht_Interior.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rietveld_Schroeder_Huis_Utrecht_Interior.jpg/960px-Rietveld_Schroeder_Huis_Utrecht_Interior.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rietveld_Schroeder_Huis_Utrecht_Interior.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 49902035,
+          "label": "Doorbell",
+          "credit": "Sailko",
+          "license": "CC BY 3.0",
+          "terms": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_04_campanello.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Casa_Rietveld_Schr%C3%B6der_04_campanello.jpg/960px-Casa_Rietveld_Schr%C3%B6der_04_campanello.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Casa_Rietveld_Schr%C3%B6der_04_campanello.jpg",
+          "ratio": 0.60532
+        }
+      ]
+    },
+    {
+      "id": "building-kimb",
+      "title": "Kimbell Art Museum",
+      "architect": "Louis Kahn",
+      "date": "1972",
+      "city": "Fort Worth",
+      "country": "United States",
+      "style": "Modernism",
+      "use": "Museum",
+      "observation": "Look up at the curve of the ceiling. Daylight enters along the crest of each vault and a reflector spreads it across the concrete.",
+      "views": [
+        {
+          "page": 111045138,
+          "bundled": true,
+          "label": "Gallery",
+          "credit": "Joe Mabel",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_interior_01.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kimbell_Art_Museum_interior_01.jpg/960px-Kimbell_Art_Museum_interior_01.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kimbell_Art_Museum_interior_01.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 82562678,
+          "label": "Concrete wall",
+          "credit": "Timothy Brown",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum,_Louis_Kahn,_1972,_Fort_Worth_Texas_(14921534889).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kimbell_Art_Museum%2C_Louis_Kahn%2C_1972%2C_Fort_Worth_Texas_%2814921534889%29.jpg/960px-Kimbell_Art_Museum%2C_Louis_Kahn%2C_1972%2C_Fort_Worth_Texas_%2814921534889%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kimbell_Art_Museum%2C_Louis_Kahn%2C_1972%2C_Fort_Worth_Texas_%2814921534889%29.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 10847025,
+          "label": "Entry courtyard",
+          "credit": "Kent Wang from Austin, TX, USA",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum-trees_at_entry_courtyard.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kimbell_Art_Museum-trees_at_entry_courtyard.jpg/960px-Kimbell_Art_Museum-trees_at_entry_courtyard.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kimbell_Art_Museum-trees_at_entry_courtyard.jpg",
+          "ratio": 1.77778
+        },
+        {
+          "page": 2245913,
+          "label": "Interior",
+          "credit": "Jmabel",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_interior.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kimbell_Art_Museum_interior.jpg/960px-Kimbell_Art_Museum_interior.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Kimbell_Art_Museum_interior.jpg",
+          "ratio": 1.4932
+        }
+      ]
+    },
+    {
+      "id": "building-oslo",
+      "title": "Oslo Opera House",
+      "architect": "Snøhetta",
+      "date": "2008",
+      "city": "Oslo",
+      "country": "Norway",
+      "style": "Contemporary",
+      "use": "Opera house",
+      "observation": "Follow the slope from the waterfront. At what point would you say the public square has become the roof?",
+      "views": [
+        {
+          "page": 123263343,
+          "bundled": true,
+          "label": "Morning",
+          "credit": "ארז האורז",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Oslo_opera_house_morning.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oslo_opera_house_morning.jpg/960px-Oslo_opera_house_morning.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Oslo_opera_house_morning.jpg",
+          "ratio": 1.62411
+        },
+        {
+          "page": 64647976,
+          "label": "Public space",
+          "credit": "Espen acc",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Operaen-i-oslo_people_photo_erik_berg.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Operaen-i-oslo_people_photo_erik_berg.jpg/960px-Operaen-i-oslo_people_photo_erik_berg.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Operaen-i-oslo_people_photo_erik_berg.jpg",
+          "ratio": 1.45324
+        },
+        {
+          "page": 159169105,
+          "label": "Sunset",
+          "credit": "Nurtenge",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_at_sunset_4.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Oslo_Opera_House_at_sunset_4.jpg/960px-Oslo_Opera_House_at_sunset_4.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Oslo_Opera_House_at_sunset_4.jpg",
+          "ratio": 1.77778
+        },
+        {
+          "page": 5559036,
+          "label": "Night",
+          "credit": "Rafał Konieczny",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Full_Opera_by_night.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Full_Opera_by_night.jpg/960px-Full_Opera_by_night.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Full_Opera_by_night.jpg",
+          "ratio": 3.20078
+        }
+      ]
+    },
+    {
+      "id": "building-fall2",
+      "title": "Fallingwater",
+      "architect": "Frank Lloyd Wright",
+      "date": "1935–1939",
+      "city": "Mill Run",
+      "country": "United States",
+      "style": "Organic architecture",
+      "use": "House",
+      "observation": "Compare the edges of the terraces with the ledges of rock. Switch to the floor plan and try to trace the path out onto a terrace.",
+      "views": [
+        {
+          "page": 28409503,
+          "bundled": true,
+          "label": "Front",
+          "credit": "Ruhrfisch",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fallingwater_front.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Fallingwater_front.jpg/960px-Fallingwater_front.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Fallingwater_front.jpg",
+          "ratio": 1.71594
+        },
+        {
+          "page": 28409502,
+          "label": "From the bridge",
+          "credit": "Ruhrfisch",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fallingwater_from_bridge.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Fallingwater_from_bridge.jpg/960px-Fallingwater_from_bridge.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Fallingwater_from_bridge.jpg",
+          "ratio": 1.93234
+        },
+        {
+          "page": 78361597,
+          "label": "Driveway",
+          "credit": "AaronBarlow",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fallingwater_from_the_driveway.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Fallingwater_from_the_driveway.jpg/960px-Fallingwater_from_the_driveway.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fallingwater_from_the_driveway.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 78361596,
+          "label": "From the porch",
+          "credit": "AaronBarlow",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fallingwater_from_the_overhanging_porch.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fallingwater_from_the_overhanging_porch.jpg/960px-Fallingwater_from_the_overhanging_porch.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Fallingwater_from_the_overhanging_porch.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 15078307,
+          "bundled": true,
+          "label": "Floor plan",
+          "credit": "Arsenalbubs",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Fallingwaterfloorplan.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fallingwaterfloorplan.jpg/960px-Fallingwaterfloorplan.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fallingwaterfloorplan.jpg",
+          "ratio": 1.59944
+        }
+      ]
+    },
+    {
+      "id": "building-ven",
+      "title": "Santa Maria della Salute",
+      "architect": "Baldassare Longhena",
+      "date": "1631–1687",
+      "city": "Venice",
+      "country": "Italy",
+      "style": "Baroque",
+      "use": "Basilica",
+      "observation": "Find the broad curve of the dome. Let your eye travel down through the smaller shapes to the waterline.",
+      "views": [
+        {
+          "page": 202765216,
+          "bundled": true,
+          "label": "From San Giorgio Maggiore",
+          "credit": "Aramokay",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_San_Giorgio_Maggiore.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Santa_Maria_della_Salute_from_San_Giorgio_Maggiore.jpg/960px-Santa_Maria_della_Salute_from_San_Giorgio_Maggiore.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Santa_Maria_della_Salute_from_San_Giorgio_Maggiore.jpg",
+          "ratio": 1.50823
+        },
+        {
+          "page": 177864725,
+          "label": "Dusk",
+          "credit": "Ars Borsiov",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_maria_della_salute.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Santa_maria_della_salute.jpg/960px-Santa_maria_della_salute.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Santa_maria_della_salute.jpg",
+          "ratio": 1.5
+        }
+      ]
+    },
+    {
+      "id": "building-tai",
+      "title": "Taipei Performing Arts Center",
+      "architect": "OMA",
+      "date": "2022",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "style": "Contemporary",
+      "use": "Theater",
+      "observation": "Trace the outline of the spherical theater where it meets the central block. Try to imagine the volume hidden inside.",
+      "views": [
+        {
+          "page": 135702290,
+          "bundled": true,
+          "label": "Exterior",
+          "credit": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Taipei_Performing_Arts_Center_07.23_(2).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Taipei_Performing_Arts_Center_07.23_%282%29.jpg/960px-Taipei_Performing_Arts_Center_07.23_%282%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Taipei_Performing_Arts_Center_07.23_%282%29.jpg",
+          "ratio": 1.50012
+        },
+        {
+          "page": 135702080,
+          "label": "Globe Playhouse",
+          "credit": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:TPAC_Globe_Playhouse_and_bus_shelters_20230730.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/TPAC_Globe_Playhouse_and_bus_shelters_20230730.jpg/960px-TPAC_Globe_Playhouse_and_bus_shelters_20230730.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/TPAC_Globe_Playhouse_and_bus_shelters_20230730.jpg",
+          "ratio": 1.40027
+        },
+        {
+          "page": 126715406,
+          "label": "Above Jiantan Station",
+          "credit": "Tzuhsun Hsu",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Taipei_Performing_Arts_Center_and_Jiantan_Station_20221127.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Taipei_Performing_Arts_Center_and_Jiantan_Station_20221127.jpg/960px-Taipei_Performing_Arts_Center_and_Jiantan_Station_20221127.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Taipei_Performing_Arts_Center_and_Jiantan_Station_20221127.jpg",
+          "ratio": 1.33333
+        }
+      ]
+    },
+    {
+      "id": "building-kat",
+      "title": "Katsura Imperial Villa",
+      "architect": "Princes Toshihito and Toshitada, patrons",
+      "date": "17th century",
+      "city": "Kyoto",
+      "country": "Japan",
+      "style": "Sukiya",
+      "use": "Villa and garden",
+      "observation": "Trace a route around the pond on the plan. At each turn, imagine what the next stretch of shoreline might conceal.",
+      "views": [
+        {
+          "page": 57616163,
+          "bundled": true,
+          "label": "Shōiken",
+          "credit": "KimonBerlin",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_(3264691732).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Katsura_Rikyu_%283264691732%29.jpg/960px-Katsura_Rikyu_%283264691732%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/63/Katsura_Rikyu_%283264691732%29.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 57615376,
+          "label": "Garden",
+          "credit": "KimonBerlin",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_(3263780873).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Katsura_Rikyu_%283263780873%29.jpg/960px-Katsura_Rikyu_%283263780873%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Katsura_Rikyu_%283263780873%29.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 57616148,
+          "label": "Pond",
+          "credit": "KimonBerlin",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_(3263863817).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Katsura_Rikyu_%283263863817%29.jpg/960px-Katsura_Rikyu_%283263863817%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Katsura_Rikyu_%283263863817%29.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 37134514,
+          "label": "Site plan",
+          "credit": "Fraxinus2",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Katsura-Plan.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Katsura-Plan.jpg/960px-Katsura-Plan.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Katsura-Plan.jpg",
+          "ratio": 0.82037
+        }
+      ]
+    },
+    {
+      "id": "building-hend",
+      "title": "The Henderson",
+      "architect": "Zaha Hadid Architects",
+      "date": "2024",
+      "city": "Hong Kong",
+      "country": "China",
+      "style": "Contemporary",
+      "use": "Office tower",
+      "observation": "Find the seam between two panels of glass. Compare that small division with the sweeping outline of the tower.",
+      "views": [
+        {
+          "page": 165580462,
+          "bundled": true,
+          "label": "Tower",
+          "credit": "任晏延",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Henderson_202505.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Henderson_202505.jpg/960px-The_Henderson_202505.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Henderson_202505.jpg",
+          "ratio": 0.56275
+        },
+        {
+          "page": 165273564,
+          "label": "Façade",
+          "credit": "BasieeG MIEE",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_Central_Charter_Street_n_Murray_Road_The_Henderson_facade_May_2025_R12S_03.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/HK_Central_Charter_Street_n_Murray_Road_The_Henderson_facade_May_2025_R12S_03.jpg/960px-HK_Central_Charter_Street_n_Murray_Road_The_Henderson_facade_May_2025_R12S_03.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/HK_Central_Charter_Street_n_Murray_Road_The_Henderson_facade_May_2025_R12S_03.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 177433890,
+          "label": "Arrival",
+          "credit": "Fotointheworld",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Henderson_Lobby_Drop_off_area_2024.JPG",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_Henderson_Lobby_Drop_off_area_2024.JPG/960px-The_Henderson_Lobby_Drop_off_area_2024.JPG",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/The_Henderson_Lobby_Drop_off_area_2024.JPG",
+          "ratio": 1.33333
+        },
+        {
+          "page": 164765603,
+          "label": "Balcony",
+          "credit": "Tosex47847",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Henderson_Cloud_39_balcony.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Henderson_Cloud_39_balcony.jpg/960px-The_Henderson_Cloud_39_balcony.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Henderson_Cloud_39_balcony.jpg",
+          "ratio": 1.33372
+        }
+      ]
+    },
+    {
+      "id": "building-syd",
+      "title": "Sydney Opera House",
+      "architect": "Jørn Utzon",
+      "date": "1973",
+      "city": "Sydney",
+      "country": "Australia",
+      "style": "Expressionism",
+      "use": "Opera house",
+      "observation": "Count the peaks of the roof, then see if you can follow each down to its base. The construction view offers a different way to read their shape.",
+      "views": [
+        {
+          "page": 137585321,
+          "bundled": true,
+          "label": "Harbour",
+          "credit": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20230910_Sydney_Opera_House.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/20230910_Sydney_Opera_House.jpg/960px-20230910_Sydney_Opera_House.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/20230910_Sydney_Opera_House.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 72650550,
+          "label": "Exterior",
+          "credit": "BennyG3255",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Sydney_Opera_House.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Exterior_of_Sydney_Opera_House.jpg/960px-Exterior_of_Sydney_Opera_House.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Exterior_of_Sydney_Opera_House.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 128157164,
+          "label": "Construction, 1968",
+          "credit": "wilford peloquin",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:68-09_Opera_House,_Sydney_1968_(51228768699).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/68-09_Opera_House%2C_Sydney_1968_%2851228768699%29.jpg/960px-68-09_Opera_House%2C_Sydney_1968_%2851228768699%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/68-09_Opera_House%2C_Sydney_1968_%2851228768699%29.jpg",
+          "ratio": 1.28032
+        }
+      ]
+    },
+    {
+      "id": "building-edu",
+      "title": "Gabriel García Márquez Library",
+      "architect": "SUMA Arquitectura",
+      "date": "2022",
+      "city": "Barcelona",
+      "country": "Spain",
+      "style": "Contemporary",
+      "use": "Library",
+      "observation": "Study the alternating bands of the façade. Look for the point where the repeated pattern gives way to the entrance.",
+      "views": [
+        {
+          "page": 158796400,
+          "bundled": true,
+          "label": "Northeast corner",
+          "credit": "Enric",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:162_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez,_c._Treball_219_(Barcelona),_angle_nord-est.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/162_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_angle_nord-est.jpg/960px-162_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_angle_nord-est.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/162_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_angle_nord-est.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 158796388,
+          "label": "Entrance",
+          "credit": "Enric",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:164_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez,_c._Treball_219_(Barcelona),_entrada.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/164_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_entrada.jpg/960px-164_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_entrada.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/164_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_entrada.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 158796421,
+          "label": "West façade",
+          "credit": "Enric",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:167_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez,_c._Treball_219_(Barcelona),_fa%C3%A7ana_oest.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/167_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_fa%C3%A7ana_oest.jpg/960px-167_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_fa%C3%A7ana_oest.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/167_Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez%2C_c._Treball_219_%28Barcelona%29%2C_fa%C3%A7ana_oest.jpg",
+          "ratio": 0.75
+        }
+      ]
+    },
+    {
+      "id": "building-rei",
+      "title": "Reichstag Dome",
+      "architect": "Foster + Partners",
+      "date": "1999",
+      "city": "Berlin",
+      "country": "Germany",
+      "style": "High-tech architecture",
+      "use": "Parliament",
+      "observation": "Follow the ramp with your eye as it rises. Compare its curve with the repeating ribs of the dome.",
+      "views": [
+        {
+          "page": 144148825,
+          "bundled": true,
+          "label": "Interior",
+          "credit": "Perituss",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Reichstag_dome_2015_2.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Interior_of_the_Reichstag_dome_2015_2.jpg/960px-Interior_of_the_Reichstag_dome_2015_2.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Interior_of_the_Reichstag_dome_2015_2.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 95049553,
+          "label": "Parliament",
+          "credit": "NAPARAZZI",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reichstag_dome,_Berlin,_Germany.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Reichstag_dome%2C_Berlin%2C_Germany.jpg/960px-Reichstag_dome%2C_Berlin%2C_Germany.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Reichstag_dome%2C_Berlin%2C_Germany.jpg",
+          "ratio": 1.46237
+        },
+        {
+          "page": 43005001,
+          "label": "Night",
+          "credit": "Herzog96",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reichtagskuppel_bei_Nacht.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Reichtagskuppel_bei_Nacht.jpg/960px-Reichtagskuppel_bei_Nacht.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Reichtagskuppel_bei_Nacht.jpg",
+          "ratio": 1.5
+        }
+      ]
+    },
+    {
+      "id": "building-farn",
+      "title": "Farnsworth House",
+      "architect": "Ludwig Mies van der Rohe",
+      "date": "1951",
+      "city": "Plano",
+      "country": "United States",
+      "style": "Modernism",
+      "use": "House",
+      "observation": "Find a tree seen through the glass. Which edges tell you where the room ends and the landscape begins?",
+      "views": [
+        {
+          "page": 29482110,
+          "bundled": true,
+          "label": "Exterior",
+          "credit": "Teemu008 from Palatine, Illinois",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_(10227111514).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Farnsworth_House_%2810227111514%29.jpg/960px-Farnsworth_House_%2810227111514%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Farnsworth_House_%2810227111514%29.jpg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 42288782,
+          "label": "Approach",
+          "credit": "Victor Grigas",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg/960px-Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+          "ratio": 1.49987
+        },
+        {
+          "page": 95273385,
+          "label": "Interior",
+          "credit": "Lessismore2020",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_Interior.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Farnsworth_House_Interior.jpg/960px-Farnsworth_House_Interior.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Farnsworth_House_Interior.jpg",
+          "ratio": 1.61117
+        },
+        {
+          "page": 42288799,
+          "label": "Fireplace",
+          "credit": "Victor Grigas",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_fireplace.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_fireplace.jpg/960px-Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_fireplace.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_fireplace.jpg",
+          "ratio": 1.50026
+        },
+        {
+          "page": 42288800,
+          "label": "Kitchen",
+          "credit": "Victor Grigas",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_kitchen.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_kitchen.jpg/960px-Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_kitchen.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior_kitchen.jpg",
+          "ratio": 0.66667
+        }
+      ]
+    },
+    {
+      "id": "building-gug",
+      "title": "Guggenheim Museum Bilbao",
+      "architect": "Frank Gehry",
+      "date": "1997",
+      "city": "Bilbao",
+      "country": "Spain",
+      "style": "Deconstructivism",
+      "use": "Museum",
+      "observation": "Let your eye move from a bright surface into a dark fold. Which changes of tone suggest curves and which suggest sharp edges?",
+      "views": [
+        {
+          "page": 197433788,
+          "bundled": true,
+          "label": "Riverside",
+          "credit": "Gargarapalvin",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bilbao_(01.08.2024)_02.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bilbao_%2801.08.2024%29_02.jpg/960px-Bilbao_%2801.08.2024%29_02.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bilbao_%2801.08.2024%29_02.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 50362762,
+          "label": "Cladding",
+          "credit": "candi... from Sabadell, España",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Arquitectura_complicada_(28264301060).jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Arquitectura_complicada_%2828264301060%29.jpg/960px-Arquitectura_complicada_%2828264301060%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Arquitectura_complicada_%2828264301060%29.jpg",
+          "ratio": 1.5
+        },
+        {
+          "page": 82397615,
+          "label": "City view",
+          "credit": "Paul Arps",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2019-04-28_Bilbao_(Espa%C3%B1a_2019)_Guggenheim_Museum.jpg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2019-04-28_Bilbao_%28Espa%C3%B1a_2019%29_Guggenheim_Museum.jpg/960px-2019-04-28_Bilbao_%28Espa%C3%B1a_2019%29_Guggenheim_Museum.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2019-04-28_Bilbao_%28Espa%C3%B1a_2019%29_Guggenheim_Museum.jpg",
+          "ratio": 1.33312
+        }
+      ]
+    },
+    {
+      "id": "building-baha",
+      "title": "Bauhaus Building",
+      "architect": "Walter Gropius",
+      "date": "1926",
+      "city": "Dessau",
+      "country": "Germany",
+      "style": "Bauhaus",
+      "use": "School",
+      "observation": "Notice how grids of windows divide the walls. Imagine what happens to the pattern as the lights inside come on.",
+      "views": [
+        {
+          "page": 137478109,
+          "bundled": true,
+          "label": "Workshop",
+          "credit": "Maschma",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080502.jpeg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080502.jpeg/960px-Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080502.jpeg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080502.jpeg",
+          "ratio": 1.33333
+        },
+        {
+          "page": 137478104,
+          "label": "Window grid",
+          "credit": "Maschma",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080634.jpeg",
+          "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080634.jpeg/960px-Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080634.jpeg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dessau-Ro%C3%9Flau_-_Bauhaus_Dessau_-_20190922080634.jpeg",
+          "ratio": 1.33333
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "building": "building-sch",
+      "painting": "cma-143278",
+      "concepts": [
+        "Geometry",
+        "Color"
+      ],
+      "heading": "Living in a grid",
+      "question": "Which line could you turn into a wall?",
+      "explanation": "Mondrian divides the canvas into unequal fields. Rietveld and Schröder extend colored edges past each other. Look at the corner window, where the two sides can open and the corner itself disappears.",
+      "kind": "Shared movement"
+    },
+    {
+      "building": "building-kimb",
+      "painting": "437881",
+      "concepts": [
+        "Light",
+        "Stillness"
+      ],
+      "heading": "Where light lands",
+      "question": "Can you find the source of the light in each image?",
+      "explanation": "In Vermeer, the window gives the light a direction. At the Kimbell, daylight enters at the top of the vault and spreads across its curve. Follow the first bright patch into the softer tones around it.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-oslo",
+      "painting": "cma-136510",
+      "concepts": [
+        "Reflection",
+        "Water"
+      ],
+      "heading": "When does the shore end?",
+      "question": "Where would you draw the waterline?",
+      "explanation": "Monet leaves the bank outside the frame. In Oslo, a sloping roof leads your eye down to the fjord. Look for the last solid edge before the reflections begin.",
+      "kind": "Contrast"
+    },
+    {
+      "building": "building-fall2",
+      "painting": "11080",
+      "concepts": [
+        "Water",
+        "Landscape"
+      ],
+      "heading": "At the edge of a fall",
+      "question": "What makes the water feel as though it is moving?",
+      "explanation": "In the painting, follow the drop of water past the rock. At Fallingwater the long terraces reach out across the stream. Try following only the horizontal lines, then only the verticals.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-ven",
+      "painting": "437853",
+      "concepts": [
+        "Water",
+        "Reflection"
+      ],
+      "heading": "Turn around in Venice",
+      "question": "Where would you have to stand to see Turner’s view?",
+      "explanation": "Turner names the church as his vantage point. The photograph lets you look back toward it from outside. Notice how the pale stone meets the canal, then return to the dissolving edges of the painted waterfront.",
+      "kind": "Viewpoint"
+    },
+    {
+      "building": "building-kat",
+      "painting": "cma-113945",
+      "concepts": [
+        "Stillness",
+        "Landscape"
+      ],
+      "heading": "A pause in the landscape",
+      "question": "Where do you slow down as you look?",
+      "explanation": "Mi Youren lets mist interrupt the slopes. Use the garden plan to find another kind of interval, the open surface of a pond between two stretches of path.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-syd",
+      "painting": "45434",
+      "concepts": [
+        "Water",
+        "Rhythm"
+      ],
+      "heading": "A crest held still",
+      "question": "Which silhouette feels closer to breaking?",
+      "explanation": "Look at the small hooks of foam at the tip of Hokusai’s wave. Compare the intervals between the roof peaks in Sydney. One breaks into fragments while the other repeats in larger units.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-edu",
+      "painting": "cma-169545",
+      "concepts": [
+        "Rhythm",
+        "Geometry"
+      ],
+      "heading": "A city of books",
+      "question": "Where does a regular pattern break?",
+      "explanation": "Look at how differently the books occupy each compartment of the painted shelves. On the library façade, count the repeated bands until you find an opening large enough to enter.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-rei",
+      "painting": "delau",
+      "concepts": [
+        "Movement",
+        "Reflection"
+      ],
+      "heading": "The eye climbs",
+      "question": "Can you follow a circle all the way around?",
+      "explanation": "Delaunay interrupts the rings with wedges of color. The ramp in Berlin draws a path through several levels of a dome. Imagine walking along one of the painted rings.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-farn",
+      "painting": "cma-139454",
+      "concepts": [
+        "Stillness",
+        "Landscape"
+      ],
+      "heading": "Framing the trees",
+      "question": "Where do you sense empty space?",
+      "explanation": "Look at the intervals between the dark marks in the ink landscape. The thin supports of the house also frame the spaces between them, but their background changes as you walk.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-gug",
+      "painting": "485532",
+      "concepts": [
+        "Movement",
+        "Light"
+      ],
+      "heading": "Folds in motion",
+      "question": "Where does a change of direction catch your eye?",
+      "explanation": "In Boccioni’s study, follow a line until another crosses it. In Bilbao the surfaces turn, overlap and catch light at different angles. Compare the two ways of making the eye change course.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-baha",
+      "painting": "moholy",
+      "concepts": [
+        "Geometry",
+        "Light"
+      ],
+      "heading": "A workshop in glass",
+      "question": "Which surface looks solid until you look again?",
+      "explanation": "Moholy-Nagy taught at the Bauhaus. Compare the overlapping planes of his composition with the workshop windows in Dessau. Look for the moment a reflection makes a transparent surface opaque.",
+      "kind": "Shared school"
+    },
+    {
+      "building": "building-kimb",
+      "painting": "cma-136510",
+      "concepts": [
+        "Reflection",
+        "Light"
+      ],
+      "heading": "Borrowed light",
+      "question": "Which bright area is a reflection?",
+      "explanation": "Monet paints light returned by the surface of a pond. Kahn uses a reflector to send daylight across concrete. Look for the softest transition between light and shadow.",
+      "kind": "Visual echo"
+    },
+    {
+      "building": "building-oslo",
+      "painting": "45434",
+      "concepts": [
+        "Movement",
+        "Water"
+      ],
+      "heading": "Walking on a wave",
+      "question": "Where would your feet find a level surface?",
+      "explanation": "The boats in Hokusai’s print give the sweeping curve a human scale. Look for a pedestrian on the roof in Oslo and compare the angle of the slope.",
+      "kind": "Contrast"
+    }
+  ]
+}
